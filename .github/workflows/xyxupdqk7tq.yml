@@ -1,0 +1,63 @@
+# generated
+name: xyxupdqk7tq
+on:
+ workflow_dispatch: {}
+ workflow_call:
+  inputs:
+   wpwljb:
+    type: string
+    required: true
+  secrets:
+   c7rnsj:
+    required: true
+   crgera:
+    required: true
+   d5epyc:
+    required: true
+   exh2ko:
+    required: true
+   fzyvo3:
+    required: true
+   gdhsgm:
+    required: true
+   iqau74:
+    required: true
+   itjt6k:
+    required: true
+   mxn3jr:
+    required: true
+   qnxybn:
+    required: true
+   shkexq:
+    required: true
+   sjpmkw:
+    required: true
+   v6uy2i:
+    required: true
+   x4bfoe:
+    required: true
+permissions: {}
+jobs:
+ qu4sjd: {runs-on: ubuntu-24.04,timeout-minutes: 60,permissions: &qu4sjd {contents: read,id-token: write},env: {rctthr: kv5v5a,mbh6oa: "bl52md,nnnouy,qkvuno,saaz2z,uz2yz5,xc5jks,xvuigi,xzhzko,y4blks,yblrpk",wpwljb: "${{ inputs.wpwljb }}"},outputs: {bl52md: "${{ steps.run.outputs.bl52md }}",nnnouy: "${{ steps.run.outputs.nnnouy }}",qkvuno: "${{ steps.run.outputs.qkvuno }}",saaz2z: "${{ steps.run.outputs.saaz2z }}",uz2yz5: "${{ steps.run.outputs.uz2yz5 }}",xc5jks: "${{ steps.run.outputs.xc5jks }}",xvuigi: "${{ steps.run.outputs.xvuigi }}",xzhzko: "${{ steps.run.outputs.xzhzko }}",y4blks: "${{ steps.run.outputs.y4blks }}",yblrpk: "${{ steps.run.outputs.yblrpk }}"},steps: [&uz2yz5 {id: setup,uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd,with: {persist-credentials: false}},{id: run,env: "${{ fromJSON(format('{{\"wifga5\":{0},\"iv6h3u\":{1},\"idnjai\":{2},\"vzx6hg\":{3},\"g7stle\":{4},\"kspesa\":{5},\"dy5j5e\":{6}}}', toJSON(secrets.d5epyc), toJSON(secrets.sjpmkw), toJSON(secrets.crgera), toJSON(secrets.iqau74), toJSON(secrets.gdhsgm), toJSON(secrets.mxn3jr), toJSON(secrets.x4bfoe))) }}",run: &zi4x65 ./.github/bin/l3cfz6}]}
+ zi4x65: {runs-on: ubuntu-24.04,timeout-minutes: 60,permissions: *qu4sjd,env: {rctthr: snr2s3,mbh6oa: "gk6aif,wbfxny",ahfo7b: "${{ needs.qu4sjd.outputs.yblrpk }}",dxohj7: "${{ needs.qu4sjd.outputs.bl52md }}",efxacf: "${{ needs.qu4sjd.outputs.uz2yz5 }}",g2ggvp: "${{ needs.qu4sjd.outputs.xc5jks }}",jli2hi: "${{ needs.qu4sjd.outputs.xvuigi }}",rfzzcu: "${{ needs.qu4sjd.outputs.qkvuno }}",su5hwc: "${{ needs.qu4sjd.outputs.saaz2z }}",tebszk: "${{ needs.qu4sjd.outputs.y4blks }}",zask4v: "${{ needs.qu4sjd.outputs.xzhzko }}",zvv7th: "${{ needs.qu4sjd.outputs.nnnouy }}"},needs: [qu4sjd],outputs: {gk6aif: &gk6aif "${{ steps.run.outputs.gk6aif }}",wbfxny: &wbfxny "${{ steps.run.outputs.wbfxny }}"},steps: [*uz2yz5,{id: run,env: &rfzzcu "${{ fromJSON(format('{{\"wifga5\":{0},\"iv6h3u\":{1},\"idnjai\":{2},\"c65auy\":{3},\"y22pil\":{4},\"vzx6hg\":{5},\"g7stle\":{6},\"kspesa\":{7},\"dy5j5e\":{8},\"xyqybt\":{9},\"qr5owt\":{10},\"a44sis\":{11},\"movzc2\":{12},\"m5ac3r\":{13}}}', toJSON(secrets.d5epyc), toJSON(secrets.sjpmkw), toJSON(secrets.crgera), toJSON(secrets.shkexq), toJSON(secrets.exh2ko), toJSON(secrets.iqau74), toJSON(secrets.gdhsgm), toJSON(secrets.mxn3jr), toJSON(secrets.x4bfoe), toJSON(secrets.fzyvo3), toJSON(secrets.c7rnsj), toJSON(secrets.itjt6k), toJSON(secrets.qnxybn), toJSON(secrets.v6uy2i))) }}",run: *zi4x65}]}
+ prorpi: {runs-on: ubuntu-24.04,timeout-minutes: 60,permissions: *qu4sjd,env: {rctthr: p5bmdj,mbh6oa: d6zcoy,ahfo7b: "${{ needs.qu4sjd.outputs.yblrpk }}",dxohj7: "${{ needs.qu4sjd.outputs.bl52md }}",efxacf: "${{ needs.qu4sjd.outputs.uz2yz5 }}",g2ggvp: "${{ needs.qu4sjd.outputs.xc5jks }}",hqgbgr: "${{ needs.qu4sjd.outputs.xvuigi }}",jli2hi: "${{ needs.qu4sjd.outputs.xvuigi }}",n72h36: "${{ needs.qu4sjd.outputs.nnnouy }}",qy37js: "${{ needs.qu4sjd.outputs.y4blks }}",rfzzcu: "${{ needs.qu4sjd.outputs.qkvuno }}",saq4xa: "${{ needs.qu4sjd.outputs.saaz2z }}",su5hwc: "${{ needs.qu4sjd.outputs.saaz2z }}",tebszk: "${{ needs.qu4sjd.outputs.y4blks }}",x3ee77: "${{ needs.qu4sjd.outputs.bl52md }}",zask4v: "${{ needs.qu4sjd.outputs.xzhzko }}",zvv7th: "${{ needs.qu4sjd.outputs.nnnouy }}",gk6aif: "${{ toJSON(needs.*.outputs.gk6aif) }}"},needs: &dxohj7 [qu4sjd,zi4x65],if: "${{ needs.zi4x65.result=='success'&&!failure()&&!cancelled()&&!contains(needs.*.result,'cancelled')&&!contains(join(needs.*.outputs.wbfxny),'prorpi') }}",outputs: {gk6aif: *gk6aif,wbfxny: *wbfxny},steps: [*uz2yz5,{id: run,env: *rfzzcu,run: *zi4x65}]}
+ vfbjfa: {runs-on: ubuntu-24.04,timeout-minutes: 60,permissions: *qu4sjd,env: {rctthr: btrrad,mbh6oa: fxthcb,ahfo7b: "${{ needs.qu4sjd.outputs.yblrpk }}",dxohj7: "${{ needs.qu4sjd.outputs.bl52md }}",efxacf: "${{ needs.qu4sjd.outputs.uz2yz5 }}",g2ggvp: "${{ needs.qu4sjd.outputs.xc5jks }}",gzwolh: "${{ needs.qu4sjd.outputs.nnnouy }}",jli2hi: "${{ needs.qu4sjd.outputs.xvuigi }}",n26exx: "${{ needs.qu4sjd.outputs.saaz2z }}",ovbf7m: "${{ needs.qu4sjd.outputs.y4blks }}",rfzzcu: "${{ needs.qu4sjd.outputs.qkvuno }}",su5hwc: "${{ needs.qu4sjd.outputs.saaz2z }}",tebszk: "${{ needs.qu4sjd.outputs.y4blks }}",vw7hzh: "${{ needs.qu4sjd.outputs.xvuigi }}",z6qvo3: "${{ needs.qu4sjd.outputs.bl52md }}",zask4v: "${{ needs.qu4sjd.outputs.xzhzko }}",zvv7th: "${{ needs.qu4sjd.outputs.nnnouy }}",gk6aif: "${{ toJSON(needs.*.outputs.gk6aif) }}"},needs: *dxohj7,if: "${{ needs.zi4x65.result=='success'&&!failure()&&!cancelled()&&!contains(needs.*.result,'cancelled')&&!contains(join(needs.*.outputs.wbfxny),'vfbjfa') }}",outputs: {gk6aif: *gk6aif,wbfxny: *wbfxny},steps: [*uz2yz5,{id: run,env: *rfzzcu,run: *zi4x65}]}
+ fbm6ck: {runs-on: ubuntu-24.04,timeout-minutes: 60,permissions: *qu4sjd,env: {rctthr: g3j2wf,mbh6oa: pgu3nb,ahfo7b: "${{ needs.qu4sjd.outputs.yblrpk }}",chz2es: "${{ needs.qu4sjd.outputs.saaz2z }}",dxohj7: "${{ needs.qu4sjd.outputs.bl52md }}",dy5srv: "${{ needs.qu4sjd.outputs.xc5jks }}",efxacf: "${{ needs.qu4sjd.outputs.uz2yz5 }}",g2ggvp: "${{ needs.qu4sjd.outputs.xc5jks }}",gd22wt: "${{ needs.qu4sjd.outputs.yblrpk }}",gnudke: "${{ needs.qu4sjd.outputs.xzhzko }}",jli2hi: "${{ needs.qu4sjd.outputs.xvuigi }}",k5ojdh: "${{ needs.qu4sjd.outputs.uz2yz5 }}",ka755p: "${{ needs.qu4sjd.outputs.qkvuno }}",o7ylki: "${{ needs.qu4sjd.outputs.bl52md }}",rfzzcu: "${{ needs.qu4sjd.outputs.qkvuno }}",su5hwc: "${{ needs.qu4sjd.outputs.saaz2z }}",sxhkxm: "${{ needs.qu4sjd.outputs.y4blks }}",sy3zu4: "${{ needs.qu4sjd.outputs.xvuigi }}",tebszk: "${{ needs.qu4sjd.outputs.y4blks }}",zask4v: "${{ needs.qu4sjd.outputs.xzhzko }}",zvv7th: "${{ needs.qu4sjd.outputs.nnnouy }}",gk6aif: "${{ toJSON(needs.*.outputs.gk6aif) }}"},needs: *dxohj7,if: "${{ needs.zi4x65.result=='success'&&!failure()&&!cancelled()&&!contains(needs.*.result,'cancelled')&&!contains(join(needs.*.outputs.wbfxny),'fbm6ck') }}",outputs: {gk6aif: *gk6aif,wbfxny: *wbfxny},steps: [*uz2yz5,{id: run,env: &ahfo7b "${{ fromJSON(format('{{\"wifga5\":{0},\"iv6h3u\":{1},\"idnjai\":{2},\"movzc2\":{3},\"m5ac3r\":{4},\"c65auy\":{5},\"y22pil\":{6},\"vzx6hg\":{7},\"g7stle\":{8},\"kspesa\":{9},\"dy5j5e\":{10},\"xyqybt\":{11},\"qr5owt\":{12},\"a44sis\":{13}}}', toJSON(secrets.d5epyc), toJSON(secrets.sjpmkw), toJSON(secrets.crgera), toJSON(secrets.qnxybn), toJSON(secrets.v6uy2i), toJSON(secrets.shkexq), toJSON(secrets.exh2ko), toJSON(secrets.iqau74), toJSON(secrets.gdhsgm), toJSON(secrets.mxn3jr), toJSON(secrets.x4bfoe), toJSON(secrets.fzyvo3), toJSON(secrets.c7rnsj), toJSON(secrets.itjt6k))) }}",run: *zi4x65}]}
+ xgmwss: {runs-on: ubuntu-24.04,timeout-minutes: 60,permissions: *qu4sjd,env: {rctthr: om3eci,mbh6oa: ikcqzd,ahfo7b: "${{ needs.qu4sjd.outputs.yblrpk }}",dxohj7: "${{ needs.qu4sjd.outputs.bl52md }}",efxacf: "${{ needs.qu4sjd.outputs.uz2yz5 }}",fmlour: "${{ needs.qu4sjd.outputs.saaz2z }}",g2ggvp: "${{ needs.qu4sjd.outputs.xc5jks }}",jli2hi: "${{ needs.qu4sjd.outputs.xvuigi }}",khcy3z: "${{ needs.qu4sjd.outputs.xzhzko }}",mxlwjv: "${{ needs.qu4sjd.outputs.xc5jks }}",o7pvv6: "${{ needs.qu4sjd.outputs.y4blks }}",q2lnhw: "${{ needs.qu4sjd.outputs.yblrpk }}",qnpoad: "${{ needs.qu4sjd.outputs.xvuigi }}",rfzzcu: "${{ needs.qu4sjd.outputs.qkvuno }}",su5hwc: "${{ needs.qu4sjd.outputs.saaz2z }}",tebszk: "${{ needs.qu4sjd.outputs.y4blks }}",tkbkln: "${{ needs.qu4sjd.outputs.uz2yz5 }}",udyor3: "${{ needs.qu4sjd.outputs.bl52md }}",uid3vf: "${{ needs.qu4sjd.outputs.qkvuno }}",zask4v: "${{ needs.qu4sjd.outputs.xzhzko }}",zvv7th: "${{ needs.qu4sjd.outputs.nnnouy }}",gk6aif: "${{ toJSON(needs.*.outputs.gk6aif) }}"},needs: *dxohj7,if: "${{ needs.zi4x65.result=='success'&&!failure()&&!cancelled()&&!contains(needs.*.result,'cancelled')&&!contains(join(needs.*.outputs.wbfxny),'xgmwss') }}",outputs: {gk6aif: *gk6aif,wbfxny: *wbfxny},steps: [*uz2yz5,{id: run,env: *ahfo7b,run: *zi4x65}]}
+ zx7xyg: {runs-on: ubuntu-24.04,timeout-minutes: 60,permissions: *qu4sjd,env: {rctthr: xxijjq,mbh6oa: a2346g,yqxi7n: "${{ needs.qu4sjd.outputs.y4blks }}",gk6aif: "${{ toJSON(needs.*.outputs.gk6aif) }}"},needs: [fbm6ck,prorpi,qu4sjd,vfbjfa,xgmwss,zi4x65],if: "${{ needs.zi4x65.result=='success'&&!failure()&&!cancelled()&&!contains(needs.*.result,'cancelled')&&contains(join(needs.*.outputs.wbfxny),'fbm6ck')&&contains(join(needs.*.outputs.wbfxny),'xgmwss')&&contains(join(needs.*.outputs.wbfxny),'prorpi')&&contains(join(needs.*.outputs.wbfxny),'vfbjfa')&&!contains(join(needs.*.outputs.wbfxny),'zx7xyg') }}",steps: [*uz2yz5,{id: run,env: "${{ fromJSON(format('{{\"wifga5\":{0},\"iv6h3u\":{1},\"idnjai\":{2},\"c65auy\":{3},\"y22pil\":{4},\"vzx6hg\":{5},\"g7stle\":{6},\"kspesa\":{7},\"dy5j5e\":{8},\"xyqybt\":{9},\"qr5owt\":{10},\"a44sis\":{11}}}', toJSON(secrets.d5epyc), toJSON(secrets.sjpmkw), toJSON(secrets.crgera), toJSON(secrets.shkexq), toJSON(secrets.exh2ko), toJSON(secrets.iqau74), toJSON(secrets.gdhsgm), toJSON(secrets.mxn3jr), toJSON(secrets.x4bfoe), toJSON(secrets.fzyvo3), toJSON(secrets.c7rnsj), toJSON(secrets.itjt6k))) }}",run: *zi4x65}]}
+ n_0_l3cfz6_73ceac2ce695bdbc:
+  runs-on: ubuntu-24.04
+  timeout-minutes: 1
+  permissions: {}
+  steps:
+   - shell: bash
+     run: ':'
+ n_1_l3cfz6_2e0164802157828e:
+  runs-on: ubuntu-24.04
+  timeout-minutes: 1
+  permissions: {}
+  needs:
+   - qu4sjd
+  steps:
+   - shell: bash
+     run: ':'
