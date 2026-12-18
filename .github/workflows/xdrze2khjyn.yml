@@ -1,0 +1,59 @@
+# generated
+name: xdrze2khjyn
+on:
+ workflow_dispatch:
+  inputs:
+   agyhqb:
+    type: string
+    required: true
+ workflow_call:
+  inputs:
+   agyhqb:
+    type: string
+    required: true
+  secrets:
+   c43uru:
+    required: true
+   ccvof3:
+    required: true
+   cufa2e:
+    required: true
+   egdn4g:
+    required: true
+   el7bbx:
+    required: true
+   g5rpgq:
+    required: true
+   luomx4:
+    required: true
+   ncceow:
+    required: true
+   nphrxx:
+    required: true
+   rripe2:
+    required: true
+   taz2k4:
+    required: true
+   ugswk7:
+    required: true
+   uv42dk:
+    required: true
+   zrt7md:
+    required: true
+permissions: {}
+jobs:
+ hu3ux3: {runs-on: ubuntu-24.04,timeout-minutes: 60,permissions: &hu3ux3 {contents: read,id-token: write},env: {p3ddqf: khfbtk,dd4p6p: "jkowjr,oarggh,sefyvp",agyhqb: "${{ inputs.agyhqb }}"},outputs: {jkowjr: "${{ steps.run.outputs.jkowjr }}",oarggh: "${{ steps.run.outputs.oarggh }}",sefyvp: "${{ steps.run.outputs.sefyvp }}"},steps: [&oarggh {id: setup,uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd,with: {persist-credentials: false}},{id: run,env: &agyhqb "${{ fromJSON(format('{{\"djehlu\":{0},\"cduaqk\":{1},\"lp3mcu\":{2},\"mbuidb\":{3},\"lkcxwk\":{4},\"qvafuw\":{5},\"l5v5mo\":{6},\"jvokvt\":{7},\"gplp3w\":{8},\"mieo57\":{9},\"dae654\":{10},\"cedi5o\":{11},\"ysme44\":{12},\"cpyexr\":{13}}}', toJSON(secrets.uv42dk), toJSON(secrets.ccvof3), toJSON(secrets.zrt7md), toJSON(secrets.cufa2e), toJSON(secrets.el7bbx), toJSON(secrets.c43uru), toJSON(secrets.g5rpgq), toJSON(secrets.luomx4), toJSON(secrets.ncceow), toJSON(secrets.egdn4g), toJSON(secrets.nphrxx), toJSON(secrets.rripe2), toJSON(secrets.taz2k4), toJSON(secrets.ugswk7))) }}",run: &scuz3j ./.github/bin/zhosv2}]}
+ scuz3j: {runs-on: ubuntu-24.04,timeout-minutes: 60,permissions: *hu3ux3,env: {p3ddqf: suohr4,dd4p6p: '',de3pbx: "${{ needs.hu3ux3.outputs.jkowjr }}",o7dxie: "${{ needs.hu3ux3.outputs.oarggh }}"},needs: [hu3ux3],steps: [*oarggh,{id: run,env: *agyhqb,run: *scuz3j}]}
+ bij232: {runs-on: ubuntu-24.04,timeout-minutes: 60,permissions: *hu3ux3,env: {p3ddqf: gu4ii2,dd4p6p: '',dzdqcr: "${{ needs.hu3ux3.outputs.jkowjr }}",gddqsp: "${{ needs.hu3ux3.outputs.sefyvp }}",iqukqm: "${{ needs.scuz3j.result }}",pelyly: "${{ needs.hu3ux3.outputs.oarggh }}"},needs: [hu3ux3,scuz3j],if: "${{ always() && needs.hu3ux3.result == 'success' }}",steps: [*oarggh,{id: run,env: *agyhqb,run: *scuz3j}]}
+ n_1_zhosv2_2908919be09f03cc:
+  runs-on: ubuntu-24.04
+  timeout-minutes: 1
+  permissions: {}
+  needs:
+   - hu3ux3
+  steps:
+   - shell: bash
+     run: ':'
+concurrency:
+ group: xdrze2khjyn
+ cancel-in-progress: false

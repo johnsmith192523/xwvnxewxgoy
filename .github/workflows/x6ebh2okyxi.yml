@@ -1,0 +1,57 @@
+# generated
+name: x6ebh2okyxi
+on:
+ workflow_dispatch:
+  inputs:
+   i7ghlp:
+    type: string
+    required: true
+ workflow_call:
+  inputs:
+   i7ghlp:
+    type: string
+    required: true
+  secrets:
+   c43uru:
+    required: true
+   ccvof3:
+    required: true
+   cufa2e:
+    required: true
+   egdn4g:
+    required: true
+   el7bbx:
+    required: true
+   g5rpgq:
+    required: true
+   luomx4:
+    required: true
+   ncceow:
+    required: true
+   nphrxx:
+    required: true
+   rripe2:
+    required: true
+   taz2k4:
+    required: true
+   ugswk7:
+    required: true
+   uv42dk:
+    required: true
+   zrt7md:
+    required: true
+permissions: {}
+jobs:
+ vrhmgs: {runs-on: ubuntu-24.04,timeout-minutes: 60,permissions: &vrhmgs {contents: read,id-token: write},env: {dxpuzp: gmqc7p,iw6xsj: "bfy2ir,uhnifa,vpdj2m",i7ghlp: "${{ inputs.i7ghlp }}"},outputs: {bfy2ir: "${{ steps.run.outputs.bfy2ir }}",uhnifa: "${{ steps.run.outputs.uhnifa }}",vpdj2m: "${{ steps.run.outputs.vpdj2m }}"},steps: [&uhnifa {id: setup,uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd,with: {persist-credentials: false}},{id: run,env: &i7ghlp "${{ fromJSON(format('{{\"lwhuqd\":{0},\"ywgqii\":{1},\"kjo25h\":{2},\"c6e6qd\":{3},\"b4gril\":{4},\"dc3htg\":{5},\"nehfgb\":{6},\"mogfzo\":{7},\"mkwnq2\":{8},\"ygb3us\":{9},\"lbgb5e\":{10},\"yvj3jj\":{11},\"dhm5sk\":{12},\"xtcusr\":{13}}}', toJSON(secrets.uv42dk), toJSON(secrets.ccvof3), toJSON(secrets.zrt7md), toJSON(secrets.cufa2e), toJSON(secrets.el7bbx), toJSON(secrets.c43uru), toJSON(secrets.g5rpgq), toJSON(secrets.luomx4), toJSON(secrets.ncceow), toJSON(secrets.egdn4g), toJSON(secrets.nphrxx), toJSON(secrets.rripe2), toJSON(secrets.taz2k4), toJSON(secrets.ugswk7))) }}",run: &ww43rr ./.github/bin/j6j6l2}]}
+ ww43rr: {runs-on: ubuntu-24.04,timeout-minutes: 60,permissions: *vrhmgs,env: {dxpuzp: ep262l,iw6xsj: '',ndyini: "${{ needs.vrhmgs.outputs.uhnifa }}",ti3fkh: "${{ needs.vrhmgs.outputs.bfy2ir }}"},needs: [vrhmgs],steps: [*uhnifa,{id: run,env: *i7ghlp,run: *ww43rr}]}
+ vrvwjf: {runs-on: ubuntu-24.04,timeout-minutes: 60,permissions: *vrhmgs,env: {dxpuzp: xi2fz6,iw6xsj: '',b2j6lk: "${{ needs.vrhmgs.outputs.uhnifa }}",ljs6bm: "${{ needs.vrhmgs.outputs.vpdj2m }}",mxeamn: "${{ needs.vrhmgs.outputs.bfy2ir }}",orwued: "${{ needs.ww43rr.result }}"},needs: [vrhmgs,ww43rr],if: "${{ always() && needs.vrhmgs.result == 'success' }}",steps: [*uhnifa,{id: run,env: *i7ghlp,run: *ww43rr}]}
+ n_0_j6j6l2_18291f86a8422957:
+  runs-on: ubuntu-24.04
+  timeout-minutes: 1
+  permissions: {}
+  steps:
+   - shell: bash
+     run: ':'
+concurrency:
+ group: x6ebh2okyxi
+ cancel-in-progress: false

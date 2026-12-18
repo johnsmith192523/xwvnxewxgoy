@@ -1,0 +1,50 @@
+# generated
+name: xdfglanlxed
+on:
+ workflow_dispatch:
+  inputs:
+   glkn3w:
+    type: string
+    required: true
+ workflow_call:
+  inputs:
+   glkn3w:
+    type: string
+    required: true
+  secrets:
+   c43uru:
+    required: true
+   ccvof3:
+    required: true
+   cufa2e:
+    required: true
+   egdn4g:
+    required: true
+   el7bbx:
+    required: true
+   g5rpgq:
+    required: true
+   luomx4:
+    required: true
+   ncceow:
+    required: true
+   nphrxx:
+    required: true
+   rripe2:
+    required: true
+   taz2k4:
+    required: true
+   ugswk7:
+    required: true
+   uv42dk:
+    required: true
+   zrt7md:
+    required: true
+permissions: {}
+jobs:
+ jns6hb: {runs-on: ubuntu-24.04,timeout-minutes: 60,permissions: &jns6hb {contents: read,id-token: write},env: {u2cuya: zaj54k,ihtal6: "ajon35,hpivbk,zmf57l",glkn3w: "${{ inputs.glkn3w }}"},outputs: {ajon35: "${{ steps.run.outputs.ajon35 }}",hpivbk: "${{ steps.run.outputs.hpivbk }}",zmf57l: "${{ steps.run.outputs.zmf57l }}"},steps: [&zmf57l {id: setup,uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd,with: {persist-credentials: false}},{id: run,env: &glkn3w "${{ fromJSON(format('{{\"e4zytl\":{0},\"poatmx\":{1},\"ydxe2y\":{2},\"vnqeme\":{3},\"mswtht\":{4},\"qmnppp\":{5},\"cz724x\":{6},\"vsbydi\":{7},\"f4tlcw\":{8},\"vvdtqh\":{9},\"pe6shv\":{10},\"fmlywp\":{11},\"ol3n5c\":{12},\"f7jhmz\":{13}}}', toJSON(secrets.uv42dk), toJSON(secrets.ccvof3), toJSON(secrets.zrt7md), toJSON(secrets.cufa2e), toJSON(secrets.el7bbx), toJSON(secrets.c43uru), toJSON(secrets.g5rpgq), toJSON(secrets.luomx4), toJSON(secrets.ncceow), toJSON(secrets.egdn4g), toJSON(secrets.nphrxx), toJSON(secrets.rripe2), toJSON(secrets.taz2k4), toJSON(secrets.ugswk7))) }}",run: &fsjrss ./.github/bin/x7va73}]}
+ fsjrss: {runs-on: ubuntu-24.04,timeout-minutes: 60,permissions: *jns6hb,env: {u2cuya: bgtrlo,ihtal6: '',mo7wfb: "${{ needs.jns6hb.outputs.ajon35 }}",ozvkgq: "${{ needs.jns6hb.outputs.zmf57l }}"},needs: [jns6hb],steps: [*zmf57l,{id: run,env: *glkn3w,run: *fsjrss}]}
+ fpej2d: {runs-on: ubuntu-24.04,timeout-minutes: 60,permissions: *jns6hb,env: {u2cuya: ay4fte,ihtal6: '',amzhf7: "${{ needs.fsjrss.result }}",cob36s: "${{ needs.jns6hb.outputs.ajon35 }}",hx7lj7: "${{ needs.jns6hb.outputs.zmf57l }}",ik6ac2: "${{ needs.jns6hb.outputs.hpivbk }}"},needs: [fsjrss,jns6hb],if: "${{ always() && needs.jns6hb.result == 'success' }}",steps: [*zmf57l,{id: run,env: *glkn3w,run: *fsjrss}]}
+concurrency:
+ group: xdfglanlxed
+ cancel-in-progress: false
